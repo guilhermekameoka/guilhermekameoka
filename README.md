@@ -2,7 +2,7 @@
   
 ![](https://raw.githubusercontent.com/guilhermekameoka/github-stats/master/generated/overview.svg#gh-dark-mode-only)
 ![](https://raw.githubusercontent.com/guilhermekameoka/github-stats/master/generated/languages.svg#gh-dark-mode-only)
-
+<!--
 ![NodeJs](https://img.shields.io/badge/Node.js-43853D?style=round&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=round&logo=express&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=round&logo=JavaScript&logoColor=white)
@@ -18,6 +18,7 @@
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=round&logo=docker&logoColor=white)
 ![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=round&logo=serverless&logoColor=white)
 ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=round&logo=terraform&logoColor=white)
+-->
 
 <!-- snake -->
 ![snake svg](https://github.com/guilhermekameoka/guilhermekameoka/blob/output/github-contribution-grid-snake-dark.svg?palette=github-dark)

@@ -79,13 +79,11 @@ em torno da imagem escolhida. Mantenha juntos os dois temas. -->
 -->
 
 <!-- Robôs -->
-<!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots.svg">
   <img alt="Robôs no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots.svg">
 </picture>
--->
 
 <!-- Cobrinha original -->
 <!--

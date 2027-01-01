@@ -19,6 +19,9 @@
 ![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=round&logo=serverless&logoColor=white)
 ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=round&logo=terraform&logoColor=white)
 
+<!-- Robôs e contribuições -->
+![Robôs explodindo os blocos do meu calendário de contribuições no GitHub](https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots.svg)
+
 <!-- snake -->
 ![snake svg](https://github.com/guilhermekameoka/guilhermekameoka/blob/output/github-contribution-grid-snake-dark.svg?palette=github-dark)
 

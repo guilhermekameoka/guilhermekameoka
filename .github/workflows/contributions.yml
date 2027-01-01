@@ -29,8 +29,8 @@ jobs:
           else
             git switch --orphan contribution-art
           fi
-          cp "$RUNNER_TEMP/calendar/"{calendar.json,robots.svg} .
-          git add calendar.json robots.svg
+          cp "$RUNNER_TEMP/calendar/"{calendar.json,robots.svg,robots-dark.svg} .
+          git add calendar.json robots.svg robots-dark.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

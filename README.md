@@ -19,8 +19,12 @@
 ![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=round&logo=serverless&logoColor=white)
 ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=round&logo=terraform&logoColor=white)
 
-<!-- Robôs e contribuições -->
-![Robôs explodindo os blocos do meu calendário de contribuições no GitHub](https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots.svg)
+<!-- minesweeper -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/minesweeper-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/minesweeper-contribution-graph.svg">
+  <img alt="Campo minado com minhas contribuições no GitHub" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/minesweeper-contribution-graph.svg">
+</picture>
 
 <!-- snake -->
 ![snake svg](https://github.com/guilhermekameoka/guilhermekameoka/blob/output/github-contribution-grid-snake-dark.svg?palette=github-dark)

@@ -19,14 +19,77 @@
 ![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=round&logo=serverless&logoColor=white)
 ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=round&logo=terraform&logoColor=white)
 
-<!-- minesweeper -->
+<!-- Animação principal reservada para Bomberman. -->
+
+<!-- Para exibir uma animação, remova apenas as duas linhas que delimitam o comentário
+em torno da imagem escolhida. Mantenha juntos os dois temas. -->
+
+<!-- Breakout -->
+<!--
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/breakout-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/breakout-contribution-graph.svg">
+  <img alt="Breakout no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/breakout-contribution-graph.svg">
+</picture>
+-->
+
+<!-- Galaga -->
+<!--
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/galaga-contribution-graph.svg">
+  <img alt="Galaga no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/galaga-contribution-graph.svg">
+</picture>
+-->
+
+<!-- Puzzle Bobble -->
+<!--
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/puzzle-bobble-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/puzzle-bobble-contribution-graph.svg">
+  <img alt="Puzzle Bobble no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/puzzle-bobble-contribution-graph.svg">
+</picture>
+-->
+
+<!-- Campo Minado -->
+<!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/minesweeper-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/minesweeper-contribution-graph.svg">
-  <img alt="Campo minado com minhas contribuições no GitHub" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/minesweeper-contribution-graph.svg">
+  <img alt="Campo Minado no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/minesweeper-contribution-graph.svg">
 </picture>
+-->
 
-<!-- snake -->
+<!-- Snake -->
+<!--
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/snake-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/snake-contribution-graph.svg">
+  <img alt="Snake no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/snake-contribution-graph.svg">
+</picture>
+-->
+
+<!-- Tetris -->
+<!--
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/tetris-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/tetris-contribution-graph.svg">
+  <img alt="Tetris no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/profile-images/tetris-contribution-graph.svg">
+</picture>
+-->
+
+<!-- Robôs -->
+<!--
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots.svg">
+  <img alt="Robôs no calendário de contribuições" src="https://raw.githubusercontent.com/guilhermekameoka/guilhermekameoka/contribution-art/robots.svg">
+</picture>
+-->
+
+<!-- Cobrinha original -->
+<!--
 ![snake svg](https://github.com/guilhermekameoka/guilhermekameoka/blob/output/github-contribution-grid-snake-dark.svg?palette=github-dark)
+-->
 
 </div>

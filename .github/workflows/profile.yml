@@ -10,6 +10,8 @@ on:
 
 permissions: {}
 concurrency: profile-animation
+env:
+  GAMES: breakout,galaga,puzzle-bobble,minesweeper,snake,tetris
 jobs:
   generate:
     if: github.ref == 'refs/heads/main'
@@ -22,12 +24,12 @@ jobs:
         uses: abozanona/pacman-contribution-graph@bc7765a57df09cd9ad4fafa082319d91fbc6bd68
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: minesweeper
+          games: ${{ env.GAMES }}
           hide_month_labels: "false"
       - uses: actions/upload-artifact@v4
         with:
           name: profile-images
-          path: dist/minesweeper-contribution-graph*.svg
+          path: dist/*-contribution-graph*.svg
           if-no-files-found: error
           retention-days: 1
   publish:
@@ -43,8 +45,10 @@ jobs:
           path: dist
       - name: Verificar os dois temas
         run: |
-          test -s dist/minesweeper-contribution-graph.svg
-          test -s dist/minesweeper-contribution-graph-dark.svg
+          for game in ${GAMES//,/ }; do
+            test -s "dist/$game-contribution-graph.svg"
+            test -s "dist/$game-contribution-graph-dark.svg"
+          done
       - name: Publicar as imagens do perfil
         uses: crazy-max/ghaction-github-pages@v4
         with:
